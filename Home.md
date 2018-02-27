@@ -1,8 +1,8 @@
 ## Country TV views and services/manager
 
-Services:
+### Services:
 * Channel manager
 * Program manager
 
-UI:
+### UI:
 * Main page
